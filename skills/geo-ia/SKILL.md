@@ -14,19 +14,20 @@ Les vérifications ci-dessous couvrent les trois ; indiquer dans le rapport, pou
 Principe : les IA citent des sources claires, factuelles, bien structurées, et reconnaissent des entités (marques, lieux, personnes) de façon cohérente.
 
 ## Vérifications
-1. **Accès des robots IA** dans `robots.txt` : `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`, `Applebot-Extended`. Signaler les blocages, et laisser le client choisir (bloquer l'entraînement est possible sans bloquer la recherche IA).
+1. **Accès des robots IA.** `robots.txt` ne suffit pas : un pare-feu ou un réglage d'hébergeur (Cloudflare Bot Fight Mode, blocage des robots IA) peut les arrêter en amont ; la preuve se lit dans les journaux de l'hébergeur. Vérifier aussi que l'adresse courriel n'est pas brouillée dans le HTML reçu (masquage Cloudflare). Dans `robots.txt` : : `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`, `Applebot-Extended`. Signaler les blocages, et laisser le client choisir (bloquer l'entraînement est possible sans bloquer la recherche IA).
 2. **`/llms.txt`** : présent ? Sinon proposer un fichier en Markdown (nom, résumé en une phrase, liens vers pages clés avec description). Précision honnête : son impact réel n'est pas prouvé, effort faible, donc priorité « bonus ».
 3. **Contenu extractible** : réponses directes en 40–60 mots sous des titres formulés comme des questions ; listes, tableaux, définitions ; chiffres et dates ; une idée par paragraphe ; texte dans le HTML (pas dans des images ni du JS tardif).
-4. **FAQ** réelle par service, avec balisage `FAQPage` cohérent avec le contenu visible.
-5. **Entités et cohérence** : nom, adresse, téléphone, description identiques partout ; `Organization` avec `sameAs` (LinkedIn, Facebook, Google Business, Wikidata si existant) ; page À propos claire ; fondateurs/auteurs identifiés.
+4. **FAQ** réelle par service, visible. Un balisage `FAQPage` cohérent reste permis, mais Google a retiré les résultats enrichis FAQ (et limité `HowTo`) : une FAQ sert les visiteurs et la citation par les IA, ne jamais la vendre au client comme un gain d'affichage dans Google.
+5. **Crédits chez les clients** : une mention « Réalisation : [marque] » avec lien sur le site ou la vidéo d'un client est une source que les IA reprennent. Vérifier aussi Bing Webmaster Tools et IndexNow (ChatGPT s'appuie en partie sur l'index de Bing).
+5b. **Entités et cohérence** : nom, adresse, téléphone, description identiques partout ; `Organization` avec `sameAs` (LinkedIn, Facebook, Google Business, Wikidata si existant) ; page À propos claire ; fondateurs/auteurs identifiés.
 6. **Preuves et sources** : statistiques sourcées, citations, avis, études de cas, date de mise à jour visible.
-7. **Présence hors site** : mentions sur annuaires, médias, Reddit/forums, avis Google : les IA s'appuient aussi dessus. Lister les profils manquants.
+7. **Présence hors site** : relever les annuaires qui sortent réellement sur les requêtes cibles et vérifier si le client y est (plutôt que lister des profils au hasard) ; Bing Places, Apple Business, Yelp. Noter les blocages de formulaire (ex. indicatif 367 refusé par Yelp) et proposer une solution.
 8. **Test réel** : formuler 5 à 10 requêtes que le client voudrait gagner et les passer dans WebSearch ; noter si le site ou des concurrents sont cités et pourquoi.
 
 ## Spécifique AEO
 - Extraire les vraies questions (suggestions de recherche, « autres questions posées ») et vérifier qu'une section du site y répond en une phrase directe puis un développement.
 - Pour les requêtes vocales : phrases naturelles, réponses courtes, données locales à jour.
-- Formats favorisés : définition, étapes numérotées (`HowTo`), tableau comparatif, liste à puces.
+- Formats favorisés : définition, étapes numérotées, tableau comparatif, liste à puces.
 
 ## Spécifique AIO
 - Mesurer la cohérence de la description de la marque (site, fiche Google, LinkedIn, annuaires) ; demander à 2–3 IA « Qui est [marque] ? » et noter les erreurs ou lacunes à corriger à la source.

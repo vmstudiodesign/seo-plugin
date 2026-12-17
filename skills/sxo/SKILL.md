@@ -10,7 +10,7 @@ description: SXO (Search Experience Optimization) : aligner la page avec l'inten
 3. **Parcours de conversion** : nombre d'étapes jusqu'au contact/achat, formulaire court, bouton d'appel mobile, prise de rendez-vous, chat. Repérer les frictions.
 4. **Confiance** : avis, logos clients, garanties, tarifs ou fourchettes, politique claire, coordonnées visibles.
 5. **Lisibilité et mobile** : tailles de texte, contraste, zones tactiles, pop-ups intrusifs, accessibilité de base (labels, alt, focus).
-6. **Mesure** : événements de conversion suivis (appel, formulaire, clic courriel) ? Sinon, recommander Search Console + analytics et définir 3 objectifs.
+6. **Mesure** : événements de conversion suivis (appel, formulaire, clic courriel) ? Sinon, recommander Search Console + analytics et définir 3 objectifs. **Loi 25 (Québec)** : toute mesure d'audience doit apparaître dans la politique de confidentialité, et un outil à cookies demande un consentement (préférer une mesure sans cookies). Comparer aussi, si dispo, le rapport mensuel de la fiche Google (consultations, clics vers le site, appels).
 7. **Tests proposés** : 3 hypothèses A/B classées par impact attendu.
 
 Sortie : constats au format `seo-audit`.

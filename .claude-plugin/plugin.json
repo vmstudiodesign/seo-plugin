@@ -1,6 +1,6 @@
 {
   "name": "seo",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Audit et optimisation de la visibilité web d'un site client : SEO, GEO/AIO (moteurs IA), SXO, local. Produit un rapport priorisé puis applique les correctifs.",
   "author": { "name": "victor" },
   "keywords": ["seo", "geo", "aio", "sxo", "audit", "visibilité"]

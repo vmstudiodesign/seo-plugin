@@ -27,8 +27,13 @@ Vérifier, avec preuve, chaque point :
 
 ## Performance et mobile
 - Core Web Vitals : LCP < 2,5 s, INP < 200 ms, CLS < 0,1 (utiliser PageSpeed Insights / CrUX si accessible, sinon indiquer « non mesuré »).
-- Images : formats modernes (WebP/AVIF), `width`/`height`, `loading="lazy"` sous la ligne de flottaison, `alt` pertinent.
+- Images : formats modernes (WebP/AVIF), `width`/`height`, `loading="lazy"` seulement sous la ligne de flottaison et jamais sur une image masquée par une animation, `alt` pertinent. Vidéos : pas de `preload="auto"` sur de gros fichiers (relever le poids total de la page), `poster` présent ; `VideoObject` avec `thumbnailUrl` si les vidéos sont hébergées sur le site.
 - Polices, scripts tiers, CSS bloquant ; cache et compression (gzip/brotli) ; viewport mobile.
+
+## Migration et hébergement
+- Après changement de plateforme, anciennes URL redirigées une par une (pas toutes vers l'accueil).
+- Copie technique de l'hébergeur cachée des moteurs.
+- Indexation réelle : requête `site:` ou rapport « Pages » de Search Console ; après un changement de DNS, vérifier que la propriété « Domaine » (TXT) est toujours valide.
 
 ## Sécurité utile au SEO
 - HTTPS valide, pas de contenu mixte, en-têtes de base.
