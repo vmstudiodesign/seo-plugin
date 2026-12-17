@@ -1,0 +1,34 @@
+---
+name: geo-ia
+description: Optimisation pour les IA et moteurs de réponse (GEO, AIO = AI Optimization, AEO = Answer Engine Optimization) : ChatGPT, Perplexity, Gemini, Google AI Overviews, assistants vocaux. Utiliser pour rendre un site citable et recommandable par les IA.
+---
+
+# GEO / AIO / AEO : être cité par les IA
+
+- **AEO (Answer Engine Optimization)** : être *la réponse* affichée : extraits optimisés, « autres questions posées », AI Overviews, assistants vocaux. Se joue sur des réponses courtes et directes, des questions réelles, `FAQPage`/`HowTo`, et le HTML propre.
+- **AIO (AI Optimization)** : être *compris et recommandé* par les modèles d'IA : entités claires, cohérence de la marque sur le web, accès des robots, preuves et sources, présence hors site.
+- **GEO (Generative Engine Optimization)** : être *cité* dans les réponses génératives (ChatGPT, Perplexity, Gemini). Combine les deux précédents.
+
+Les vérifications ci-dessous couvrent les trois ; indiquer dans le rapport, pour chaque constat, s'il relève surtout d'AEO, d'AIO ou des deux.
+
+Principe : les IA citent des sources claires, factuelles, bien structurées, et reconnaissent des entités (marques, lieux, personnes) de façon cohérente.
+
+## Vérifications
+1. **Accès des robots IA** dans `robots.txt` : `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`, `Applebot-Extended`. Signaler les blocages, et laisser le client choisir (bloquer l'entraînement est possible sans bloquer la recherche IA).
+2. **`/llms.txt`** : présent ? Sinon proposer un fichier en Markdown (nom, résumé en une phrase, liens vers pages clés avec description). Précision honnête : son impact réel n'est pas prouvé, effort faible, donc priorité « bonus ».
+3. **Contenu extractible** : réponses directes en 40–60 mots sous des titres formulés comme des questions ; listes, tableaux, définitions ; chiffres et dates ; une idée par paragraphe ; texte dans le HTML (pas dans des images ni du JS tardif).
+4. **FAQ** réelle par service, avec balisage `FAQPage` cohérent avec le contenu visible.
+5. **Entités et cohérence** : nom, adresse, téléphone, description identiques partout ; `Organization` avec `sameAs` (LinkedIn, Facebook, Google Business, Wikidata si existant) ; page À propos claire ; fondateurs/auteurs identifiés.
+6. **Preuves et sources** : statistiques sourcées, citations, avis, études de cas, date de mise à jour visible.
+7. **Présence hors site** : mentions sur annuaires, médias, Reddit/forums, avis Google : les IA s'appuient aussi dessus. Lister les profils manquants.
+8. **Test réel** : formuler 5 à 10 requêtes que le client voudrait gagner et les passer dans WebSearch ; noter si le site ou des concurrents sont cités et pourquoi.
+
+## Spécifique AEO
+- Extraire les vraies questions (suggestions de recherche, « autres questions posées ») et vérifier qu'une section du site y répond en une phrase directe puis un développement.
+- Pour les requêtes vocales : phrases naturelles, réponses courtes, données locales à jour.
+- Formats favorisés : définition, étapes numérotées (`HowTo`), tableau comparatif, liste à puces.
+
+## Spécifique AIO
+- Mesurer la cohérence de la description de la marque (site, fiche Google, LinkedIn, annuaires) ; demander à 2–3 IA « Qui est [marque] ? » et noter les erreurs ou lacunes à corriger à la source.
+
+Sortie : constats au format `seo-audit`, plus une liste de 5 à 10 requêtes à suivre dans le temps.
